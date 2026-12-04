@@ -1,0 +1,37 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   8%|8         | 16/199 [00:00<00:01, 147.90it/s]Loading weights:  30%|###       | 60/199 [00:00<00:00, 289.46it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 662.20it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+bert-base-uncased: параметров 109.5 млн; train=3000, epochs=2, lr=2e-05, bs=16, max_len=128, устройство: cpu
+  эпоха 1 шаг 25/376 loss=0.6871
+  эпоха 1 шаг 50/376 loss=0.6535
+  эпоха 1 шаг 75/376 loss=0.6041
+  эпоха 1 шаг 100/376 loss=0.5630
+  эпоха 1 шаг 125/376 loss=0.5461
+  эпоха 1 шаг 150/376 loss=0.5164
+  эпоха 1 шаг 175/376 loss=0.4944
+ЭПОХА {'epoch': 1, 'train_loss': 0.4843, 'train_acc': 0.762, 'val_loss': 0.4337, 'val_accuracy': 0.838, 'val_precision': 0.7979, 'val_recall': 0.9087, 'val_f1': 0.8497, 'epoch_time_s': 1384.5}
+  эпоха 2 шаг 200/376 loss=0.2788
+  эпоха 2 шаг 225/376 loss=0.2807
+  эпоха 2 шаг 250/376 loss=0.2743
+  эпоха 2 шаг 275/376 loss=0.2651
+  эпоха 2 шаг 300/376 loss=0.2532
+  эпоха 2 шаг 325/376 loss=0.2463
+  эпоха 2 шаг 350/376 loss=0.2469
+  эпоха 2 шаг 375/376 loss=0.2479
+ЭПОХА {'epoch': 2, 'train_loss': 0.2481, 'train_acc': 0.91, 'val_loss': 0.4332, 'val_accuracy': 0.83, 'val_precision': 0.7909, 'val_recall': 0.9008, 'val_f1': 0.8423, 'epoch_time_s': 1516.4}
+ТЕСТ {'accuracy': 0.85, 'precision': 0.8176, 'recall': 0.901, 'f1': 0.8573} обучение 3023 c, инференс 125.21 мс/отзыв
+DONE

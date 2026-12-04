@@ -1,0 +1,54 @@
+{
+ "model": "bert-base-uncased",
+ "args": {
+  "model": "bert-base-uncased",
+  "train": 3000,
+  "val": 500,
+  "epochs": 2,
+  "lr": 2e-05,
+  "bs": 16,
+  "threads": 6,
+  "tag": "bert"
+ },
+ "params": 109483778,
+ "env": {
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "threads": 6,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.4843,
+   "train_acc": 0.762,
+   "val_loss": 0.4337,
+   "val_accuracy": 0.838,
+   "val_precision": 0.7979,
+   "val_recall": 0.9087,
+   "val_f1": 0.8497,
+   "epoch_time_s": 1384.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2481,
+   "train_acc": 0.91,
+   "val_loss": 0.4332,
+   "val_accuracy": 0.83,
+   "val_precision": 0.7909,
+   "val_recall": 0.9008,
+   "val_f1": 0.8423,
+   "epoch_time_s": 1516.4
+  }
+ ],
+ "train_time_s": 3022.8,
+ "test": {
+  "accuracy": 0.85,
+  "precision": 0.8176,
+  "recall": 0.901,
+  "f1": 0.8573
+ },
+ "test_loss": 0.3994,
+ "test_n": 2000,
+ "inference_ms_per_review": 125.21
+}

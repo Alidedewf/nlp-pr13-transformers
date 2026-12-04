@@ -1,0 +1,36 @@
+{
+ "args": {
+  "model": "bert-base-uncased",
+  "train": 3000,
+  "val": 500,
+  "epochs": 2,
+  "lr": 2e-05,
+  "bs": 16,
+  "threads": 6,
+  "tag": "bert"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.4843,
+   "train_acc": 0.762,
+   "val_loss": 0.4337,
+   "val_accuracy": 0.838,
+   "val_precision": 0.7979,
+   "val_recall": 0.9087,
+   "val_f1": 0.8497,
+   "epoch_time_s": 1384.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2481,
+   "train_acc": 0.91,
+   "val_loss": 0.4332,
+   "val_accuracy": 0.83,
+   "val_precision": 0.7909,
+   "val_recall": 0.9008,
+   "val_f1": 0.8423,
+   "epoch_time_s": 1516.4
+  }
+ ]
+}

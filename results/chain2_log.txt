@@ -1,0 +1,28 @@
+[noreg] параметров 4.19 млн | {'tag': 'noreg', 'pos': 'sin', 'heads': 4, 'd_model': 128, 'layers': 2, 'd_ff': 256, 'dropout': 0.0, 'wd': 0.0, 'lr': 0.0005, 'sched': 'linear', 'epochs': 4, 'bs': 64, 'pool': 'mean', 'threads': 3, 'n_train': 10000}
+[noreg] {'epoch': 1, 'train_loss': 0.6211, 'train_acc': 0.636, 'val_loss': 0.5584, 'val_acc': 0.7115, 'val_f1': 0.6968, 'epoch_time_s': 216.6}
+[noreg] {'epoch': 2, 'train_loss': 0.4797, 'train_acc': 0.7666, 'val_loss': 0.5312, 'val_acc': 0.734, 'val_f1': 0.7305, 'epoch_time_s': 217.9}
+[noreg] {'epoch': 3, 'train_loss': 0.3752, 'train_acc': 0.8336, 'val_loss': 0.5658, 'val_acc': 0.726, 'val_f1': 0.74, 'epoch_time_s': 206.9}
+[noreg] {'epoch': 4, 'train_loss': 0.2592, 'train_acc': 0.8992, 'val_loss': 0.6619, 'val_acc': 0.729, 'val_f1': 0.7192, 'epoch_time_s': 215.0}
+[noreg] TEST2000 {'accuracy': 0.728, 'precision': 0.7341, 'recall': 0.715, 'f1': 0.7244} | TEST5000 {'accuracy': 0.7284, 'precision': 0.7326, 'recall': 0.7215, 'f1': 0.727} | обучение 892 c
+DONE
+[reg] параметров 4.19 млн | {'tag': 'reg', 'pos': 'sin', 'heads': 4, 'd_model': 128, 'layers': 2, 'd_ff': 256, 'dropout': 0.3, 'wd': 0.1, 'lr': 0.0005, 'sched': 'linear', 'epochs': 4, 'bs': 64, 'pool': 'mean', 'threads': 3, 'n_train': 10000}
+[reg] {'epoch': 1, 'train_loss': 0.6601, 'train_acc': 0.5903, 'val_loss': 0.6151, 'val_acc': 0.6565, 'val_f1': 0.6336, 'epoch_time_s': 234.7}
+[reg] {'epoch': 2, 'train_loss': 0.6042, 'train_acc': 0.6679, 'val_loss': 0.5938, 'val_acc': 0.695, 'val_f1': 0.6692, 'epoch_time_s': 229.7}
+[reg] {'epoch': 3, 'train_loss': 0.5837, 'train_acc': 0.6823, 'val_loss': 0.577, 'val_acc': 0.705, 'val_f1': 0.6862, 'epoch_time_s': 228.4}
+[reg] {'epoch': 4, 'train_loss': 0.5659, 'train_acc': 0.7023, 'val_loss': 0.5805, 'val_acc': 0.711, 'val_f1': 0.6964, 'epoch_time_s': 243.8}
+[reg] TEST2000 {'accuracy': 0.7025, 'precision': 0.7039, 'recall': 0.699, 'f1': 0.7015} | TEST5000 {'accuracy': 0.7026, 'precision': 0.7084, 'recall': 0.6911, 'f1': 0.6997} | обучение 976 c
+DONE
+[cosine] параметров 4.19 млн | {'tag': 'cosine', 'pos': 'sin', 'heads': 4, 'd_model': 128, 'layers': 2, 'd_ff': 256, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.0005, 'sched': 'cosine', 'epochs': 4, 'bs': 64, 'pool': 'mean', 'threads': 3, 'n_train': 10000}
+[cosine] {'epoch': 1, 'train_loss': 0.6318, 'train_acc': 0.626, 'val_loss': 0.5718, 'val_acc': 0.704, 'val_f1': 0.6992, 'epoch_time_s': 293.4}
+[cosine] {'epoch': 2, 'train_loss': 0.5386, 'train_acc': 0.7224, 'val_loss': 0.5381, 'val_acc': 0.732, 'val_f1': 0.7208, 'epoch_time_s': 255.0}
+[cosine] {'epoch': 3, 'train_loss': 0.4982, 'train_acc': 0.7536, 'val_loss': 0.527, 'val_acc': 0.737, 'val_f1': 0.7314, 'epoch_time_s': 283.4}
+[cosine] {'epoch': 4, 'train_loss': 0.4802, 'train_acc': 0.767, 'val_loss': 0.528, 'val_acc': 0.739, 'val_f1': 0.7361, 'epoch_time_s': 215.4}
+[cosine] TEST2000 {'accuracy': 0.752, 'precision': 0.7442, 'recall': 0.768, 'f1': 0.7559} | TEST5000 {'accuracy': 0.7476, 'precision': 0.7405, 'recall': 0.7642, 'f1': 0.7522} | обучение 1080 c
+DONE
+[large] параметров 9.99 млн | {'tag': 'large', 'pos': 'sin', 'heads': 4, 'd_model': 256, 'layers': 4, 'd_ff': 512, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.0005, 'sched': 'linear', 'epochs': 4, 'bs': 64, 'pool': 'mean', 'threads': 3, 'n_train': 10000}
+[large] {'epoch': 1, 'train_loss': 0.6313, 'train_acc': 0.6317, 'val_loss': 0.562, 'val_acc': 0.7145, 'val_f1': 0.6864, 'epoch_time_s': 547.3}
+[large] {'epoch': 2, 'train_loss': 0.5273, 'train_acc': 0.7372, 'val_loss': 0.5303, 'val_acc': 0.74, 'val_f1': 0.7395, 'epoch_time_s': 658.2}
+[large] {'epoch': 3, 'train_loss': 0.4822, 'train_acc': 0.7683, 'val_loss': 0.5304, 'val_acc': 0.7615, 'val_f1': 0.7491, 'epoch_time_s': 569.5}
+[large] {'epoch': 4, 'train_loss': 0.4533, 'train_acc': 0.7828, 'val_loss': 0.5119, 'val_acc': 0.763, 'val_f1': 0.7604, 'epoch_time_s': 247.9}
+[large] TEST2000 {'accuracy': 0.746, 'precision': 0.733, 'recall': 0.774, 'f1': 0.7529} | TEST5000 {'accuracy': 0.7498, 'precision': 0.7426, 'recall': 0.7666, 'f1': 0.7544} | обучение 2077 c
+DONE

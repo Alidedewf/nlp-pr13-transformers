@@ -1,0 +1,80 @@
+{
+ "tag": "noreg",
+ "args": {
+  "tag": "noreg",
+  "pos": "sin",
+  "heads": 4,
+  "d_model": 128,
+  "layers": 2,
+  "d_ff": 256,
+  "dropout": 0.0,
+  "wd": 0.0,
+  "lr": 0.0005,
+  "sched": "linear",
+  "epochs": 4,
+  "bs": 64,
+  "pool": "mean",
+  "threads": 3,
+  "n_train": 10000
+ },
+ "params": 4188546,
+ "env": {
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "threads": 3,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6211,
+   "train_acc": 0.636,
+   "val_loss": 0.5584,
+   "val_acc": 0.7115,
+   "val_f1": 0.6968,
+   "epoch_time_s": 216.6
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.4797,
+   "train_acc": 0.7666,
+   "val_loss": 0.5312,
+   "val_acc": 0.734,
+   "val_f1": 0.7305,
+   "epoch_time_s": 217.9
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3752,
+   "train_acc": 0.8336,
+   "val_loss": 0.5658,
+   "val_acc": 0.726,
+   "val_f1": 0.74,
+   "epoch_time_s": 206.9
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.2592,
+   "train_acc": 0.8992,
+   "val_loss": 0.6619,
+   "val_acc": 0.729,
+   "val_f1": 0.7192,
+   "epoch_time_s": 215.0
+  }
+ ],
+ "train_time_s": 891.7,
+ "best_val_epoch": 2,
+ "test2000": {
+  "accuracy": 0.728,
+  "precision": 0.7341,
+  "recall": 0.715,
+  "f1": 0.7244
+ },
+ "test5000": {
+  "accuracy": 0.7284,
+  "precision": 0.7326,
+  "recall": 0.7215,
+  "f1": 0.727
+ },
+ "inference_ms_per_review": 4.172
+}
